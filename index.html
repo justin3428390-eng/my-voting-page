@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>22歲的平行宇宙：畢業後，我成了哪種大人？</title>
+    <style>
+        /* 全域樣式：暗黑科技極簡風 */
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'PingFang TC', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+            background-color: #0d1117;
+            color: #c9d1d9;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        .scene {
+            width: 100%;
+            max-width: 650px;
+            padding: 40px 20px;
+            box-sizing: border-box;
+            text-align: center;
+            animation: fadeIn 0.5s ease-in-out;
+        }
+
+        .hidden {
+            display: none !important;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            color: #58a6ff;
+            margin-bottom: 20px;
+            letter-spacing: 2px;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            color: #ff7b72;
+            margin-bottom: 20px;
+        }
+
+        .subtitle, .story-text {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #8b949e;
+            margin-bottom: 30px;
+        }
+
+        .choice-buttons {
+            max-width: 450px;
+            margin: 0 auto;
+        }
+
+        button {
+            background-color: #21262d;
+            color: #c9d1d9;
+            border: 1px solid #30363d;
+            border-radius: 6px;
+            padding: 14px 20px;
+            font-size: 1rem;
+            cursor: pointer;
+            display: block;
+            width: 100%;
+            margin-bottom: 15px;
+            text-align: left;
+            box-sizing: border-box;
+            position: relative;
+            transition: all 0.2s ease;
+        }
+
+        button:hover {
+            background-color: #238636;
+            color: #ffffff;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(46, 164, 79, 0.3);
+        }
+
+        .restart-btn {
+            text-align: center !important;
+            max-width: 200px;
+            margin: 20px auto 0 auto;
+        }
+
+        blockquote {
+            background: #161b22;
+            border-left: 4px solid #58a6ff;
+            padding: 15px;
+            text-align: left;
+            font-size: 0.95rem;
+            color: #8b949e;
+            margin: 20px 0 30px 0;
+            border-radius: 0 6px 6px 0;
+            line-height: 1.6;
+        }
+
+        .badge {
+            background-color: rgba(56, 139, 253, 0.15);
+            color: #58a6ff;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            display: inline-block;
+            margin-bottom: 15px;
+            letter-spacing: 1px;
+        }
+
+        .good-badge {
+            background-color: rgba(46, 164, 79, 0.2);
+            color: #3fb950;
+            border: 1px solid rgba(46, 164, 79, 0.4);
+        }
+
+        /* 統一控制圖片樣式，防止圖片變形且維持響應式大小 */
+        .story-img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 8px;
+            border: 1px solid #30363d;
+            margin-bottom: 25px;
+            background-color: #161b22; /* 圖片還沒放進去時的預留底色 */
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="scene" id="start-scene">
+        <div class="content">
+            <h1>22 歲的平行宇宙</h1>
+            <p class="subtitle">畢業典禮結束了，走出校門的你，正站在人生的十字路口...</p>
+            <button class="restart-btn" onclick="changeScene('start-scene', 'choice-scene-1')">開始抉擇</button>
+        </div>
+    </header>
+
+    <section class="scene hidden" id="choice-scene-1">
+        <div class="content">
+            <h2>【 第一抉擇點 】</h2>
+            <img class="story-img" src="images/main-crossroad.jpg" alt="畢業十字路口">
+            <p class="story-text">看著四周都在討論未來的同學，以及桌上各種通知書。你決定...</p>
+            <div class="choice-buttons">
+                <button onclick="changeScene('choice-scene-1', 'sub-choice-study')">🎓 繼續讀研究所，躲進象牙塔</button>
+                <button onclick="changeScene('choice-scene-1', 'sub-choice-work')">💼 直接就業，提早被社會毒打</button>
+                <button onclick="changeScene('choice-scene-1', 'sub-choice-delay')">⏳ 延畢保平安，能拖一年是一年</button>
+                <button onclick="changeScene('choice-scene-1', 'sub-choice-gap')">🌍 去澳洲打工度假，體驗瘋狂世界</button>
+                <button onclick="changeScene('choice-scene-1', 'sub-choice-media')">🦄 全職經營自媒體，跟演算法對賭</button>
+                <button onclick="changeScene('choice-scene-1', 'sub-choice-exam')">📝 成為全職考生，決戰國家考試</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="scene hidden" id="sub-choice-study">
+        <div class="content">
+            <h2>【 研究所的生存之道 】</h2>
+            <img class="story-img" src="images/study-choose-professor.jpg" alt="選擇指導教授">
+            <p class="story-text">進了研究所後，面對選指導教授的關鍵時刻，你決定...</p>
+            <div class="choice-buttons">
+                <button onclick="changeScene('sub-choice-study', 'next-study-boss')">😈 大老級教授：資源超多，但把你當勞工操</button>
+                <button onclick="changeScene('sub-choice-study', 'next-study-angel')">😇 放養型教授：簽章放行快，但論文得自生自滅</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="scene hidden" id="next-study-boss">
+        <div class="content">
+            <h2>【 學術奴隸的極限 】</h2>
+            <img class="story-img" src="images/study-boss-midnight.jpg" alt="深夜的實驗室">
+            <p class="story-text">兩年來，你半夜還在幫忙報帳、改計畫，眼神裡的光快熄滅了。此時大老丟給你一個國際頂級合作計畫，但代價是可能要再延畢半年，你決定...</p>
+            <div class="choice-buttons">
+                <button onclick="changeScene('next-study-boss', 'end-study-boss-giveup')">🏃 提早停損：拒絕計畫，趕快寫完基本論文拿到畢業證書走人</button>
+                <button onclick="changeScene('next-study-boss', 'end-study-boss-stay')">🔥 咬牙堅持：接下計畫，沒日沒夜地拚出國際頂尖論文</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="scene hidden" id="next-study-angel">
+        <div class="content">
+            <h2>【 孤獨的論文幽靈 】</h2>
+            <img class="story-img" src="images/study-angel-ghost.jpg" alt="空曠的圖書館與空白Word">
+            <p class="story-text">教授完全不管你，你的進度嚴重落後，每天看著空白的 Word 發呆。眼看同學都要口試了，你決定...</p>
+            <div class="choice-buttons">
+                <button onclick="changeScene('next-study-angel', 'end-study-angel-change')">🔄 主動出擊：積極找學長姐與外部資源救火，重寫可行性高的題目</button>
+                <button onclick="changeScene('next-study-angel', 'end-study-angel-stay')">🧘 保持步調：不隨波逐流，堅持自己冷門但有興趣的深刻研究</button>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="scene hidden" id="sub-choice-work">
+        <div class="content">
+            <h2>【 職場叢林的門票 】</h2>
+            <img class="story-img" src="images/work-choose-company.jpg" alt="科技大廠與新創公司的抉擇">
+            <p class="story-text">投出去的履歷陸續收到回音，擺在面前的兩家公司，你會去哪？</p>
+            <div class="choice-buttons">
+                <button onclick="changeScene('sub-choice-work', 'next-work-big')">🏢 科技大廠：薪水極高，但代價是你的頭髮與肝</button>
+                <button onclick="changeScene('sub-choice-work', 'next-work-startup')">🚀 瘋狂新創：同事很酷，但共體時艱薪水低</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="scene hidden" id="next-work-big">
+        <div class="content">
+            <h2>【 金手銬與夜班 】</h2>
+            <img class="story-img" src="images/work-big-pressure.jpg" alt="大廠主管的壓力逼迫">
+            <p class="story-text">兩年後你戶頭很有錢，但你已經不記得上次看夕陽是何時，高壓環境讓你每天都在崩潰邊緣。此時迎來大部門重組，你決定...</p>
+            <div class="choice-buttons">
+                <button onclick="changeScene('next-work-big', 'end-work-big-quit')">🌱 調適生活：申請轉調到準時下班的養生部門，雖然分紅變少</button>
+                <button onclick="changeScene('next-work-big', 'end-work-big-stay')">💪 精進專業：堅持在核心高壓單位，摸透大廠運作流程與頂級人脈</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="scene hidden" id="next-work-startup">
+        <div class="content">
+            <h2>【 新創風暴的存亡 】</h2>
+            <img class="story-img" src="images/work-startup-crisis.jpg" alt="新創公司白板前的激烈爭論">
+            <p class="story-text">雖然同事很酷、學到很多，但公司資金鏈突然出現危機，老闆希望大家共體時艱減薪共度難關，你決定...</p>
+            <div class="choice-buttons">
+                <button onclick="changeScene('next-work-startup', 'end-work-startup-leave')">✈️ 帶著經驗跳槽：利用學到的全方位技能，跳槽到穩定成長的中型企業</button>
+                <button onclick="changeScene('next-work-startup', 'end-work-startup-stay')">🤝 與公司共生死：自願留下來研發核心新產品，賭一把公司的未來</button>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="scene hidden" id="sub-choice-delay">
+        <div class="content">
+            <h2>【 延畢生的逃避雖有用 】</h2>
+            <img class="story-img" src="images/delay-choose-path.jpg" alt="夕陽下的大學校園大道">
+            <p class="story-text">多出來的這一年校園時光，你打算怎麼度過？</p>
+            <div class="choice-buttons">
+                <button onclick="changeScene('sub-choice-delay', 'next-delay-club')">🎸 瘋狂玩社團與戀愛：把以前沒玩到的青春補回來</button>
+                <button onclick="changeScene('sub-choice-delay', 'next-delay-intern')">📈 瘋狂找實習：名義上延畢，實際上是想偷偷累積履歷</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="scene hidden" id="next-delay-club">
+        <div class="content">
+            <h2>【 青春的最後一舞 】</h2>
+            <img class="story-img" src="images/delay-club-stage.jpg" alt="熱血社團樂團舞台表演">
+            <p class="story-text">這一年你過得像夢一樣快樂，但畢業季再次來臨，社團夥伴們都要各奔東西，你面對真實社會的焦慮湧上，你決定...</p>
+            <div class="choice-buttons">
+                <button onclick="changeScene('next-delay-club', 'end-delay-club-normal')">🎒 回歸主流：把熱血收進回憶，認真包裝軟實力投身一般職場</button>
+                <button onclick="changeScene('next-delay-club', 'end-delay-club-dream')">🎵 跨界結合：將社團經營、辦活動的經驗，轉化為文化創意產業的資本</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="scene hidden" id="next-delay-intern">
+        <div class="content">
+            <h2>【 實習生的大企業試煉 】</h2>
+            <img class="story-img" src="images/delay-intern-office.jpg" alt="實習生對高階主管做簡報">
+            <p class="story-text">你一邊延畢一邊在大企業實習，累得像條狗，但最後公司提供了一個正職轉正的考核機會，要跟其他名校畢業生競爭，你決定...</p>
+            <div class="choice-buttons">
+                <button onclick="changeScene('next-delay-intern', 'end-delay-intern-other')">🌍 開拓新路：不待在原本實習的框架，帶著這份頂級履歷去挑戰海外職缺</button>
+                <button onclick="changeScene('next-delay-intern', 'end-delay-intern-stay')">🎯 全力爭取轉正：利用一整年下來對公司內部流程的熟悉，一舉拿下正職</button>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="scene hidden" id="sub-choice-gap">
+        <div class="content">
+            <h2>【 澳洲大冒險的路線 】</h2>
+            <img class="story-img" src="images/gap-choose-work.jpg" alt="澳洲地圖與草莓咖啡">
+            <p class="story-text">抵達澳洲黃金海岸，為了維持生計，你決定去做哪種工作？</p>
+            <div class="choice-buttons">
+                <button onclick="changeScene('sub-choice-gap', 'next-gap-farm')">🍓 偏遠偏鄉農場採莓果：勞力活賺體力錢，還能集二簽</button>
+                <button onclick="changeScene('sub-choice-gap', 'next-gap-city')">☕ 市區網美咖啡廳當吧檯手：練習英文口說，體驗都市生活</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="scene hidden" id="next-gap-farm">
+        <div class="content">
+            <h2>【 烈日下的腰酸背痛 】</h2>
+            <img class="story-img" src="images/gap-farm-sun.jpg" alt="澳洲烈日下的寬廣草莓農場">
+            <p class="story-text">在偏遠農場的生活異常艱苦，每天日曬雨淋、全身酸痛。此時二簽順利到手，但你開始懷疑自己是不是在出賣勞力，你決定...</p>
+            <div class="choice-buttons">
+                <button onclick="changeScene('next-gap-farm', 'end-gap-farm-back')">🛬 帶著資本回台：結束兩年農場生活，帶著存下來的第一桶金回台創業/生活</button>
+                <button onclick="changeScene('next-gap-farm', 'end-gap-farm-stay')">🚜 晉升管理職：申請成為農場的工頭（Supervisor），開始學習團隊管理與供應鏈</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="scene hidden" id="next-gap-city">
+        <div class="content">
+            <h2>【 墨爾本的咖啡香 】</h2>
+            <img class="story-img" src="images/gap-city-cafe.jpg" alt="墨爾本巷弄英倫風咖啡廳">
+            <p class="story-text">你成功進了市區咖啡廳，英文大幅進步，每天跟各國顧客聊天。但澳洲簽證即將到期，面臨去留抉擇，你決定...</p>
+            <div class="choice-buttons">
+                <button onclick="changeScene('next-gap-city', 'end-gap-city-back')">🇹🇼 回台推廣咖啡文化：將澳洲純正的特種咖啡文化與生活態度帶回台灣創業</button>
+                <button onclick="changeScene('next-gap-city', 'end-gap-city-stay')">🇦🇺 爭取當地雇主擔保：精進技術，向老闆爭取工作簽證，挑戰移民澳洲</button>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="scene hidden" id="sub-choice-media">
+        <div class="content">
+            <h2>【 流量密碼的抉擇 】</h2>
+            <img class="story-img" src="images/media-choose-type.jpg" alt="相機麥克風與剪輯螢幕">
+            <p class="story-text">坐在電腦前的你，決定主攻哪種類型的內容？</p>
+            <div class="choice-buttons">
+                <button onclick="changeScene('sub-choice-media', 'next-media-face')">🤡 露臉拍搞笑短影音：節奏快，但要扛得住酸民無情炎上</button>
+                <button onclick="changeScene('sub-choice-media', 'next-media-voice')">🎙️ 不露臉冷知識解說：靠乾貨說話，但前期完全沒人看</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="scene hidden" id="next-media-face">
+        <div class="content">
+            <h2>【 炎上與黑粉的洗禮 】</h2>
+            <img class="story-img" src="images/media-face-comments.jpg" alt="手機螢幕滿滿的愛心與酸民留言">
+            <p class="story-text">你因為一支搞笑影片暴紅，迅速累積十萬粉絲，但隨之而來的是黑粉的無情攻擊與私訊謾罵，你感到精神壓力極大，你決定...</p>
+            <div class="choice-buttons">
+                <button onclick="changeScene('next-media-face', 'end-media-face-behind')">🛡️ 轉型幕後：退居幕後做企劃與導演，培育其他新人，開設影音工作室</button>
+                <button onclick="changeScene('next-media-face', 'end-media-face-stay')">👑 心態強大不退縮：把酸民留言當成企劃素材，大膽做自己，成功接下大牌業配</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="scene hidden" id="next-media-voice">
+        <div class="content">
+            <h2>【 零點閱率的黑夜 】</h2>
+            <img class="story-img" src="images/media-voice-studio.jpg" alt="專業錄音室高階麥克風">
+            <p class="story-text">前半年數據慘淡，每支影片只有幾百個人看。正當你快要把積蓄花光時，一支講述歷史冷知識的影片突然被演算法眷顧，開始瘋傳。此時你決定...</p>
+            <div class="choice-buttons">
+                <button onclick="changeScene('next-media-voice', 'end-media-voice-commercial')">💵 快速變現：開始大量接業配、開付私密社群，把流量在短期內轉化成現金</button>
+                <button onclick="changeScene('next-media-voice', 'end-media-voice-stay')">📚 深耕IP品質：拒絕劣質業配，推出高品質的線上帶付費課程，打造個人知識品牌</button>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="scene hidden" id="sub-choice-exam">
+        <div class="content">
+            <h2>【 國考戰士的修煉場 】</h2>
+            <img class="story-img" src="images/exam-choose-strategy.jpg" alt="堆積如山的法典與螢光筆">
+            <p class="story-text">面對龐大的考科，你決定採取哪種讀書策略？</p>
+            <div class="choice-buttons">
+                <button onclick="changeScene('sub-choice-exam', 'next-exam-home')">🏠 獨自在家閉門苦讀：省下補習費，但要對抗驚人的孤獨與怠惰</button>
+                <button onclick="changeScene('sub-choice-exam', 'next-exam-cram')">🏫 報名保證上榜補習班：每天按表操課，但補習費讓你荷包大失血</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="scene hidden" id="next-exam-home">
+        <div class="content">
+            <h2>【 孤獨的閉關修煉 】</h2>
+            <img class="story-img" src="images/exam-home-lonely.jpg" alt="孤獨的書桌與畫滿叉的日曆">
+            <p class="story-text">在家讀了半年，你快被巨大的孤獨感壓垮，而且第一年放榜你以 0.5 分之差落榜，心態面臨崩潰。看著積蓄見底，你決定...</p>
+            <div class="choice-buttons">
+                <button onclick="changeScene('next-exam-home', 'end-exam-home-parttime')">🌓 兼職應戰：找一份早五晚九的輕鬆兼職，維持生計並繼續一邊備考</button>
+                <button onclick="changeScene('next-exam-home', 'end-exam-home-stay')">🎯 最後一搏：拒絕所有社交，破釜沉舟調整答題框架，再堅持全職準備一年</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="scene hidden" id="next-exam-cram">
+        <div class="content">
+            <h2>【 補習班的鋼鐵紀律 】</h2>
+            <img class="story-img" src="images/exam-cram-classroom.jpg" alt="百人大型補習班黑板寫滿重點">
+            <p class="story-text">補習班每天逼你模擬考，你成為考題機器。但你發現高壓高強度的背誦讓你對這個科目產生嚴重的排斥感。正式考試就在下個月，你決定...</p>
+            <div class="choice-buttons">
+                <button onclick="changeScene('next-exam-cram', 'end-exam-cram-enterprise')">💡 轉戰企業法務：放棄考公職，將補習班學到的精準法規知識直接轉戰民間企業爭取高薪</button>
+                <button onclick="changeScene('next-exam-cram', 'end-exam-cram-stay')">✍️ 鐵血執行到底：壓抑情緒，嚴格執行名師的解題模板，走進考場決一死戰</button>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="scene hidden" id="end-study-boss-giveup">
+        <div class="content">
+            <span class="badge good-badge">人生里程碑 A-1</span>
+            <h2>【 清醒的業界專家 】</h2>
+            <img class="story-img" src="images/end-study-boss-giveup.jpg" alt="自信的企業研發部主管">
+            <p class="story-text">你雖然放棄了大老的國際計畫，但準時畢業的你帶著紮實的研究基本功，提早進入頂尖外企研發部。你很慶幸自己當年沒有盲目追求虛名，在業界，你的實務解決能力讓你混得風生水起！</p>
+            <blockquote>💡 堅持的力量：知道自己要什麼，勇敢地對不適合的「過度承載」說不，也是一種對人生的堅持。</blockquote>
+            <button class="restart-btn" onclick="restart('end-study-boss-giveup')">重選人生宇宙</button>
+        </div>
+    </section>
+
+    <section class="scene hidden" id="end-study-boss-stay">
+        <div class="content">
+            <span class="badge good-badge">人生里程碑 A-2</span>
+            <h2>【 國際學術新星 】</h2>
+            <img class="story-img" src="images/end-study-boss-stay.jpg" alt="國際學術研討會台上發表">
+            <p class="story-text">你熬過了最痛苦的半年，成功在國際頂級期刊發表第一作者論文！畢業時，你直接獲得了頂尖大學博士班的全額獎學金邀請。你當年的咬牙堅持，為你打開了世界級學術大門！</p>
+            <blockquote>💡 堅持的力量：真正的科學巔峰，往往留給那些在最黑的夜裡依然願意往前多走一步的人。</blockquote>
+            <button class="restart-btn" onclick="restart('end-study-boss-stay')">重選人生宇宙</button>
+        </div>
+    </section>
+
+    <section class="scene hidden" id="end-study-angel-change">
+        <div class="content">
+            <span class="badge good-badge">人生里程碑 A-3</span>
+            <h2>【 逆境崛起的專案經理 】</h2>
+            <img class="story-img" src="images/end-study-angel-change.jpg" alt="白板前幹練沉穩的PM經理">
+            <p class="story-text">面對放養型教授，你沒有自生自滅。你主動串聯資源、找企業合作。這段「自己救自己」的過程，反而培養了你極其強大的專案管理與談判能力，一畢業就被獵頭挖角去當明星 PM！</p>
+            <blockquote>💡 堅持的力量：當環境不給資源時，你堅持為自己開路，這本身就是最頂級的職場超能力。</blockquote>
+            <button class="restart-btn" onclick="restart('end-study-angel-change')">重選人生宇宙</button>
+        </div>
+    </section>
+
+    <section class="scene hidden" id="end-study-angel-stay">
+        <div class="content">
+            <span class="badge good-badge">人生里程碑 A-4</span>
+            <h2>【 獨立思想的孤獨研究者 】</h2>
+            <img class="story-img" src="images/end-study-angel-stay.jpg" alt="溫馨滿是書籍的個人研究室">
+            <p class="story-text">你雖然比別人多花了半年畢業，但因為題目是你真正熱愛的，你挖掘得比誰都深。這篇論文後來獲得了年度最佳論文獎。你堅持了自己的步調，證明了慢工也能出細活！</p>
+            <blockquote>💡 堅持的力量：不要看別人走得多快，在自己的時區裡把根扎深，開出來的花才最抗風雨。</blockquote>
+            <button class="restart-btn" onclick="restart('end-study-angel-stay')">重選人生宇宙</button>
+        </div>
+    </section>
+
+    <section class="scene hidden" id="end-work-big-quit">
+        <div class="content">
+            <span class="badge good-badge">人生里程碑 B-1</span>
+            <h2>【 WLB 滿分的生活大師 】</h2>
+            <img class="story-img" src="images/end-work-big-quit.jpg" alt="夕陽下在公園開心騎單車">
+            <p class="story-text">你轉調到了能準時下班的部門。雖然薪水少了分紅，但你找回了健康。你利用下班時間健身、下廚、陪伴家人。擁有大廠的光環，同時享受著高品質的人生，你找到了最完美的平衡！</p>
+            <blockquote>💡 堅持的力量：堅持捍衛自己生活的品質，不盲目被金錢綁架，是現代社會最清醒的堅持。</blockquote>
+            <button class="restart-btn" onclick="restart('end-work-big-quit')">重選人生宇宙</button>
+        </div>
+    </section>
+
+    <section class="scene hidden" id="end-work-big-stay">
+        <div class="content">
+            <span class="badge good-badge">人生里程碑 B-2</span>
+            <h2>【 年輕的高階核心主管 】</h2>
+            <img class="story-img" src="images/end-work-big-stay.jpg" alt="高層辦公室手拿咖啡俯瞰夜景">
+            <p class="story-text">你扛住了核心部門的超級高壓！兩年後，你對底層技術與跨部門協調瞭若指掌。你被破格提拔為公司最年輕的技術主管。雖然辛苦，但看著手上的識別證與巨額分紅，你為當年的強大心態感到驕傲！</p>
+            <blockquote>💡 堅持的力量：承受住別人承受不住的壓力，才能看見別人看不見的絕美風景。</blockquote>
+            <button class="restart-btn" onclick="restart('end-work-big-stay')">重選人生宇宙</button>
+        </div>
+    </section>
+
+    <section class="scene hidden" id="end-work-startup-leave">
+        <div class="content">
+            <span class="badge good-badge">人生里程碑 B-3</span>
+            <h2>【 搶手的全能職場特種兵 】</h2>
+            <img class="story-img" src="images/end-work-startup-leave.jpg" alt="在新辦公室被熱烈歡迎的員工">
+            <p class="story-text">你帶著在新創鍛鍊出來的「一人抵三人」全方位即戰力，跳槽到了一間正在快速擴張的中型公司。你靈活的思維與解決問題的速度讓新主管大為驚豔，薪水直接翻倍！</p>
+            <blockquote>💡 堅持的力量：在新創學到的技能不會背叛你，堅持吸收養分，走到哪裡你都是最耀眼的星星。</blockquote>
+            <button class="restart-btn" onclick="restart('end-work-startup-leave')">重選人生宇宙</button>
+        </div>
+    </section>
+
+    <section class="scene hidden" id="end-work-startup-stay">
+        <div class="content">
+            <span class="badge good-badge">人生里程碑 B-4</span>
+            <h2>【 獨當一面的新創元老股東 】</h2>
+            <img class="story-img" src="images/end-work-startup-stay.jpg" alt="開香檳慶祝成功拿到大額融資">
+            <p class="story-text">你陪著公司撐過了最難的半年！你們研發的核心產品大獲成功，公司順利拿到 A 輪大額融資。作為不離不棄的初期元老，老闆兌現承諾給了你核心股份。你賭贏了，也為自己的眼光與堅持喝采！</p>
+            <blockquote>💡 堅持的力量：與偉大的夢想共體時艱，當夢想起飛時，你將站在巨人的肩膀上。</blockquote>
+            <button class="restart-btn" onclick="restart('end-work-startup-stay')">重選人生宇宙</button>
+        </div>
+    </section>
+
+    <section class="scene hidden" id="end-delay-club-normal">
+        <div class="content">
+            <span class="badge good-badge">人生里程碑 C-1</span>
+            <h2>【 充滿故事的魅力職場人 】</h2>
+            <img class="story-img" src="images/end-delay-club-normal.jpg" alt="聚會上幽默發言受歡迎的主角">
+            <p class="story-text">你回歸了主流職場。雖然起步晚了一年，但因為你擁有那一年豐富的社團與戀愛洗禮，你的人際溝通技巧極其出眾。在公司裡你幽默、大方，極具團隊凝聚力，成為最受歡迎的明日之星！</p>
+            <blockquote>💡 堅持的力量：青春沒有白走的路，你堅持體驗過人生的精采，那份靈魂的厚度誰也拿不走。</blockquote>
+            <button class="restart-btn" onclick="restart('end-delay-club-normal')">重選人生宇宙</button>
+        </div>
+    </section>
+
+    <section class="scene hidden" id="end-delay-club-dream">
+        <div class="content">
+            <span class="badge good-badge">人生里程碑 C-2</span>
+            <h2>【 潮流文創藝術總監 】</h2>
+            <img class="story-img" src="images/end-delay-club-dream.jpg" alt="戴著對講機帥氣指揮音樂祭現場">
+            <p class="story-text">你堅持了對藝術與活動的熱愛，將延畢一年的精華轉化為資本。你進入了頂尖的文創娛樂公司，策劃了多場萬人爆滿的音樂祭。你把興趣做成了專業，活成了大家最羨慕的熱血大人！</p>
+            <blockquote>💡 堅持的力量：把熱血做到極致，市場就會為你的情懷與專業買單。</blockquote>
+            <button class="restart-btn" onclick="restart('end-delay-club-dream')">重選人生宇宙</button>
+        </div>
+    </section>
+
+    <section class="scene hidden" id="end-delay-intern-other">
+        <div class="content">
+            <span class="badge good-badge">人生里程碑 C-3</span>
+            <h2>【 跨越國界的跨國經理人 】</h2>
+            <img class="story-img" src="images/end-delay-intern-other.jpg" alt="拉著行李箱走在新加坡商務區">
+            <p class="story-text">你不甘於待在舒適圈，帶著大廠實習的亮眼成績，成功申請到了新加坡跨國企業的職缺！你跳脫了當地的薪資結構，在更廣闊的國際舞台上施展拳腳，視野從此變得無比寬廣！</p>
+            <blockquote>💡 堅持的力量：不給自己設限，堅持往更高、更遠的地方看，世界就會是你的舞台。</blockquote>
+            <button class="restart-btn" onclick="restart('end-delay-intern-other')">重選人生宇宙</button>
+        </div>
+    </section>
+
+    <section class="scene hidden" id="end-delay-intern-stay">
+        <div class="content">
+            <span class="badge good-badge">人生里程碑 C-4</span>
+            <h2>【 閃耀的大廠正規軍 】</h2>
+            <img class="story-img" src="images/end-delay-intern-stay.jpg" alt="辦公桌上精美的正規員工名牌">
+            <p class="story-text">轉正成功！你擊敗了眾多名校應屆畢業生，直接無縫接軌成為這家跨國大廠的正職人員。因為你有一整年的實習鋪墊，你一上任就駕輕就熟，深得高層信任，職涯起跑點直接超越同齡人！</p>
+            <blockquote>💡 堅持的力量：沉穩布局、默默累積，當機會來臨時，你的堅持就是你最強大的底牌。</blockquote>
+            <button class="restart-btn" onclick="restart('end-delay-intern-stay')">重選人生宇宙</button>
+        </div>
+    </section>
+
+    <section class="scene hidden" id="end-gap-farm-back">
+        <div class="content">
+            <span class="badge good-badge">人生里程碑 D-1</span>
+            <h2>【 經濟獨立的優雅創業家 】</h2>
+            <img class="story-img" src="images/end-gap-farm-back.jpg" alt="綠意與質感兼具的複合選品店">
+            <p class="story-text">你帶著在澳洲農場用汗水換來的百萬台幣第一桶金回台。你不僅達成了財務上的安全感，更用這筆錢開了一家屬於自己的文青工作室。那段在異鄉吃苦的堅持，給了你面對任何困境的底氣！</p>
+            <blockquote>💡 堅持的力量：出賣體力並不丟臉，只要目標明確，每一滴汗水都會化為未來獨立自主的養分。</blockquote>
+            <button class="restart-btn" onclick="restart('end-gap-farm-back')">重選人生宇宙</button>
+        </div>
+    </section>
+
+    <section class="scene hidden" id="end-gap-farm-stay">
+        <div class="content">
+            <span class="badge good-badge">人生里程碑 D-2</span>
+            <h2>【 跨國跨文化管理大師 】</h2>
+            <img class="story-img" src="images/end-gap-farm-stay.jpg" alt="在大型農場辦公室指揮跨國團隊">
+            <p class="story-text">你堅持留在澳洲農場並成功晉升為 Supervisor！你開始管理來自世界各地的打工度假青年，協調大型農產品供應鏈。這份超酷的跨國管理經驗，讓你被澳洲當地的農業物流大廠相中，成功拿到長期工作簽證！</p>
+            <blockquote>💡 堅持的力量：基層也能做成專業。在最平凡的崗位上展現管理長才，一樣能破格逆襲。</blockquote>
+            <button class="restart-btn" onclick="restart('end-gap-farm-stay')">重選人生宇宙</button>
+        </div>
+    </section>
+
+    <section class="scene hidden" id="end-gap-city-back">
+        <div class="content">
+            <span class="badge good-badge">人生里程碑 D-3</span>
+            <h2>【 頂級精品咖啡品牌創辦人 】</h2>
+            <img class="story-img" src="images/end-gap-city-back.jpg" alt="工業風潮流咖啡廳門口大排長龍">
+            <p class="story-text">你將墨爾本充滿人文溫度的澳式咖啡（Flat White）與悠閒的生活態度帶回台灣，開了一家極具特色的街邊咖啡廳。流利的英文與獨特的氛圍讓你的店迅速爆紅，成為城市裡最指標性的咖啡品牌！</p>
+            <blockquote>💡 堅持的力量：把世界的精華看進眼裡、帶回故鄉，你就是文化與品味的開創者。</blockquote>
+            <button class="restart-btn" onclick="restart('end-gap-city-back')">重選人生宇宙</button>
+        </div>
+    </section>
+
+    <section class="scene hidden" id="end-gap-city-stay">
+        <div class="content">
+            <span class="badge good-badge">人生里程碑 D-4</span>
+            <h2>【 移民澳洲的夢想實踐者 】</h2>
+            <img class="story-img" src="images/end-gap-city-stay.jpg" alt="雪梨歌劇院前手拿澳洲永居PR簽證">
+            <p class="story-text">你堅持留在當地，憑藉著出色的拉花技術與無可挑剔的顧客讚譽，老闆決定正式為你出資擔保工作簽證！幾年後，你順利拿到了澳洲永居權，每天下班都能去衝浪，真正活成了你夢想中的模樣！</p>
+            <blockquote>💡 堅持的力量：當你真心熱愛異鄉的生活，並把它做到極致，那個地方就會張開雙臂擁抱你。</blockquote>
+            <button class="restart-btn" onclick="restart('end-gap-city-stay')">重選人生宇宙</button>
+        </div>
+    </section>
+
+    <section class="scene hidden" id="end-media-face-behind">
+        <div class="content">
+            <span class="badge good-badge">人生里程碑 E-1</span>
+            <h2>【 新媒體帝國的幕後操盤手 】</h2>
+            <img class="story-img" src="images/end-media-face-behind.jpg" alt="高端影音工作室內指導剪輯">
+            <p class="story-text">你深刻體會到網紅的生命週期。你堅持留在這行，但聰明地轉型幕後。你成立了自媒體顧問與影音代營運工作室，利用當年的爆紅經驗，成功幫好幾家大企業操盤，成為年營收破千萬的幕後大老闆！</p>
+            <blockquote>💡 堅持的力量：轉彎不等於放棄，堅持在新媒體賽道上尋找最適合自己的生態位，才是智者的選擇。</blockquote>
+            <button class="restart-btn" onclick="restart('end-media-face-behind')">重選人生宇宙</button>
+        </div>
+    </section>
+
+    <section class="scene hidden" id="end-media-face-stay">
+        <div class="content">
+            <span class="badge good-badge">人生里程碑 E-2</span>
+            <h2>【 現象級百萬頂流網紅 】</h2>
+            <img class="story-img" src="images/end-media-face-stay.jpg" alt="手拿百萬訂閱獎牌站在頒獎禮紅毯">
+            <p class="story-text">你擁有一顆鋼鐵大心臟！你把酸民的攻擊轉化為自嘲與幽默神企劃，反而吸引了更多人被你的真實給圈粉。兩年後，你突破百萬訂閱，開創了自己的潮流品牌，正式封神，成為這個時代最具影響力的意見領袖！</p>
+            <blockquote>💡 堅持的力量：殺不死你的，只會讓你變得更強大。堅持做自己，演算法終究會對你臣服。</blockquote>
+            <button class="restart-btn" onclick="restart('end-media-face-stay')">重選人生宇宙</button>
+        </div>
+    </section>
+
+    <section class="scene hidden" id="end-media-voice-commercial">
+        <div class="content">
+            <span class="badge good-badge">人生里程碑 E-3</span>
+            <h2>【 超高變現率的商業怪才 】</h2>
+            <img class="story-img" src="images/end-media-voice-commercial.jpg" alt="電腦螢幕上顯示驚人的電商銷售額">
+            <p class="story-text">你抓住流量爆發的時機，迅速進行商業化。因為你的冷知識頻道受眾含金量極高，你推出的客製化周邊與私密讀書會瞬間爆滿。你成功在畢業兩年內為自己買下了人生第一間房！</p>
+            <blockquote>💡 堅持的力量：堅持對數據的敏感度，將流量與商業完美結合，是新時代最務實的成功。</blockquote>
+            <button class="restart-btn" onclick="restart('end-media-voice-commercial')">重選人生宇宙</button>
+        </div>
+    </section>
+
+    <section class="scene hidden" id="end-media-voice-stay">
+        <div class="content">
+            <span class="badge good-badge">人生里程碑 E-4</span>
+            <h2>【 備受尊敬的數位知識IP 】</h2>
+            <img class="story-img" src="images/end-media-voice-stay.jpg" alt="大型演講廳作為主講人發言">
+            <p class="story-text">你不向速食流量低頭，堅持產出最高品質的深度乾貨影片。最終，你打造了無可取代的個人品牌，線上深度課程大賣，更被邀請到各大頂尖論壇演講。你用實力證明了，有深度內容在網路上永遠有市場！</p>
+            <blockquote>💡 堅持的力量：不隨波逐流，堅持產出真正有價值的內容，時間會送你最尊貴的王冠。</blockquote>
+            <button class="restart-btn" onclick="restart('end-media-voice-stay')">重選人生宇宙</button>
+        </div>
+    </section>
+
+    <section class="scene hidden" id="end-exam-home-parttime">
+        <div class="content">
+            <span class="badge good-badge">人生里程碑 F-1</span>
+            <h2>【 接軌政府高層的智庫專家 】</h2>
+            <img class="story-img" src="images/end-exam-home-parttime.jpg" alt="政府決策智庫內與專家研討報告">
+            <p class="story-text">兼職備考雖然累，但那份兼職工作反而讓你接触到了民間產業的真實痛點。第二年你順利上榜公職，因為你擁有民間實務經驗，一進去就展現出非凡的政策制定能力，迅速被提拔至中央決策智庫！</p>
+            <blockquote>💡 堅持的力量：適時地為生活找緩衝，堅持拉長戰線，也是一種充滿智慧的曲線救國。</blockquote>
+            <button class="restart-btn" onclick="restart('end-exam-home-parttime')">重選人生宇宙</button>
+        </div>
+    </section>
+
+    <section class="scene hidden" id="end-exam-home-stay">
+        <div class="content">
+            <span class="badge good-badge">人生里程碑 F-2</span>
+            <h2>【 全國高分榜眼 】</h2>
+            <img class="story-img" src="images/end-exam-home-stay.jpg" alt="國考放榜紅圈圈出榜眼名字">
+            <p class="story-text">破釜沉舟的堅持迎來了最璀璨的果實！第二年放榜，你以全國第二名的超高分數「榜眼」之姿強勢錄取！你被分發到人人稱羨的黃金核心機關，成為受人尊敬、生活極其穩定的公職菁英！</p>
+            <blockquote>💡 堅持的力量：承受住最深沉的孤獨，經受住落榜的打擊，你的考卷終究會驚艷所有人。</blockquote>
+            <button class="restart-btn" onclick="restart('end-exam-home-stay')">重選人生宇宙</button>
+        </div>
+    </section>
+
+    <section class="scene hidden" id="end-exam-cram-enterprise">
+        <div class="content">
+            <span class="badge good-badge">人生里程碑 F-3</span>
+            <h2>【 炙手可熱的百萬企業法務 】</h2>
+            <img class="story-img" src="images/end-exam-cram-enterprise.jpg" alt="高檔大樓內自信審閱跨國合約">
+            <p class="story-text">你發現自己不適合體制內的死板公職，於是果斷轉戰民間。補習班練就的鋼鐵條文記憶與解題邏輯，讓你在科技大廠的合約審查中無往不利。你擺脫了公職的死薪水，拿到了高額的年薪與彈性發展空間！</p>
+            <blockquote>💡 堅持的力量：將學到的知識換個賽道發揮。堅持你的專業，此處不留人，自有留人處。</blockquote>
+            <button class="restart-btn" onclick="restart('end-exam-cram-enterprise')">重選人生宇宙</button>
+        </div>
+    </section>
+
+    <section class="scene hidden" id="end-exam-cram-stay">
+        <div class="content">
+            <span class="badge good-badge">人生里程碑 F-4</span>
+            <h2>【 鐵血執法司法菁英 】</h2>
+            <img class="story-img" src="images/end-exam-cram-stay.jpg" alt="法庭內身穿制服顯得威嚴莊嚴">
+            <p class="story-text">你壓抑了所有情緒，像台機器一樣完美執行名師模板，你在正式考試中一役成名，高分錄取！你穿上了代表公平正義的制服，雖然體制內規矩繁多，但你為自己贏得了終身的社會地位與保障！</p>
+            <blockquote>💡 堅持的力量：將紀律執行到極致。用斯巴達式的堅持，為自己敲開命運的鐵門。</blockquote>
+            <button class="restart-btn" onclick="restart('end-exam-cram-stay')">重選人生宇宙</button>
+        </div>
+    </section>
+
+
+    <script>
+        function changeScene(currentId, nextId) {
+            const currentScene = document.getElementById(currentId);
+            const nextScene = document.getElementById(nextId);
+            
+            if (currentScene && nextScene) {
+                currentScene.classList.add('hidden');
+                nextScene.classList.remove('hidden');
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+        }
+
+        function restart(currentId) {
+            const currentScene = document.getElementById(currentId);
+            const startScene = document.getElementById('start-scene');
+            
+            if (currentScene && startScene) {
+                currentScene.classList.add('hidden');
+                startScene.classList.remove('hidden');
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+        }
+    </script>
+</body>
+</html>
